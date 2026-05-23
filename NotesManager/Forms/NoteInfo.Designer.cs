@@ -48,11 +48,11 @@
             // 
             // TextBoxNoteName
             // 
-            this.TextBoxNoteName.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
-            this.TextBoxNoteName.Location = new Point(12, 76);
-            this.TextBoxNoteName.Name = "TextBoxNoteName";
-            this.TextBoxNoteName.Size = new Size(836, 31);
-            this.TextBoxNoteName.TabIndex = 1;
+            TextBoxNoteName.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
+            TextBoxNoteName.Location = new Point(12, 76);
+            TextBoxNoteName.Name = "TextBoxNoteName";
+            TextBoxNoteName.Size = new Size(836, 31);
+            TextBoxNoteName.TabIndex = 1;
             // 
             // TextBoxPriority
             // 
@@ -112,7 +112,7 @@
         #endregion
 
         private Label LabelOfNotesName;
-        private TextBox textBox1;
+        private TextBox TextBoxNoteName;
         private TextBox TextBoxPriority;
         private Label LabelOfPriority;
         private CheckBox CheckBoxOfReady;
